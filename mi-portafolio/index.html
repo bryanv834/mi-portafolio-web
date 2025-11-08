@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portafolio — Bryan Valencia</title>
+  <meta name="description" content="[RESUMEN CORTO DE MI PERFIL PROFESIONAL]" />
+  <link rel="stylesheet" href="css/style.css" />
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    // Config opcional de Tailwind (colores de marca)
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brand: {
+              50: '#eff6ff',
+              100: '#dbeafe',
+              200: '#bfdbfe',
+              300: '#93c5fd',
+              400: '#60a5fa',
+              500: '#3b82f6',
+              600: '#2563eb',
+              700: '#1d4ed8',
+              800: '#1e40af',
+              900: '#1e3a8a'
+            }
+          }
+        }
+      }
+    }
+  </script>
+  <!-- Fuente -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+</head>
+<body class="text-slate-800 bg-white scroll-smooth">
+  <!-- NAV -->
+  <header class="sticky top-0 z-50 backdrop-blur bg-white/80 border-b border-slate-200">
+    <nav class="max-w-6xl mx-auto px-4 py-3 flex items-center justify-between">
+      <a class="navbar-brand" href="#inicio">
+  <img src="assets/img/logo1.png" alt="Logo de Bryan Alarcón" width="120" height="auto">
+</a>
+      <button id="btn-menu" class="md:hidden p-2 rounded-lg border border-slate-300" aria-label="Abrir menú">
+        
+      </button>
+      <ul id="menu" class="hidden md:flex gap-6">
+        <li><a href="#inicio" class="nav-link hover:text-brand-600">Inicio</a></li>
+        <li><a href="#sobre-mi" class="nav-link hover:text-brand-600">Sobre mí</a></li>
+        <li><a href="#portafolio" class="nav-link hover:text-brand-600">Portafolio</a></li>
+        <li><a href="#habilidades" class="nav-link hover:text-brand-600">Habilidades</a></li>
+        <li><a href="#contacto" class="nav-link hover:text-brand-600">Contacto</a></li>
+      </ul>
+    </nav>
+    <ul id="menu-mobile" class="md:hidden hidden px-4 pb-4 space-y-2 border-t border-slate-200 bg-white">
+      <li><a href="#inicio" class="block py-2">Inicio</a></li>
+      <li><a href="#sobre-mi" class="block py-2">Sobre mí</a></li>
+      <li><a href="#portafolio" class="block py-2">Portafolio</a></li>
+      <li><a href="#habilidades" class="block py-2">Habilidades</a></li>
+      <li><a href="#contacto" class="block py-2">Contacto</a></li>
+    </ul>
+  </header>
+
+  <!-- INICIO -->
+  <section id="inicio" class="max-w-6xl mx-auto px-4 py-20 grid md:grid-cols-2 gap-10 items-center">
+    <div>
+      <span class="inline-block text-sm tracking-wider uppercase text-brand-600 font-semibold">Disponible para oportunidades</span>
+      <h1 class="mt-3 text-4xl md:text-5xl font-extrabold leading-tight">
+        Hola, soy <span class="gradient-text">Bryan Valencia</span><br/>
+        <span class="text-slate-600 font-semibold">Desarrollador web</span>
+      </h1>
+      <p class="mt-4 text-slate-600">
+         Soy estudiante de Ingeniería en Tecnologias de la Información apasionado por el desarrollo web. 
+         Me gusta crear soluciones funcionales y visualmente atractivas, aplicando buenas prácticas de programación. 
+         Mi objetivo es seguir aprendiendo y crecer como desarrollador full stack.
+      </p>
+      <div class="mt-6 flex gap-3">
+        <a href="docs/Bryan_Valencia_CV.pdf" class="btn-primary" target="_blank">Descargar CV (pdf)</a>
+        <a href="#contacto" class="btn-secondary">Contactar</a>
+      </div>
+      <!-- Redes sociales -->
+<div class="social-links mt-4">
+  <a href="https://github.com/bryanv834" target="_blank" aria-label="GitHub" class="text-dark me-3 fs-4">
+    <i class="fa-brands fa-github"></i>
+  </a>
+  <a href="https://www.linkedin.com/in/bryan-david-valencia-alarcon-a0128a395/" target="_blank" aria-label="LinkedIn" class="text-primary me-3 fs-4">
+    <i class="fa-brands fa-linkedin"></i>
+  </a>
+  <a href="https://x.com/brya80897" target="_blank" aria-label="Twitter/X" class="text-dark fs-4">
+    <i class="fa-brands fa-x-twitter"></i>
+  </a>
+</div>
+
+    </div>
+    <div class="relative">
+      <img src="assets/img/perfil.png" alt="Foto de [TU NOMBRE]" class="w-full max-w-md mx-auto rounded-2xl shadow-xl object-cover aspect-square"/>
+      <div class="absolute -z-10 inset-0 blur-3xl bg-brand-200/40 rounded-full"></div>
+    </div>
+  </section>
+
+  <!-- SOBRE MI -->
+  <section id="sobre-mi" class="section">
+    <div class="section-header">
+      <h2>Sobre mí</h2>
+      <p>Conoce mi perfil profesional y valores.</p>
+    </div>
+    <div class="max-w-4xl mx-auto grid md:grid-cols-3 gap-8 items-start">
+      <div class="md:col-span-2 space-y-4">
+        <p>Soy estudiante de Ingeniería en Tecnologias de la Información con una gran pasión por el desarrollo web. 
+          Me motiva aprender constantemente y aplicar mis conocimientos en la creación de soluciones digitales que faciliten la vida de las personas. 
+          Disfruto del proceso de transformar ideas en proyectos funcionales y visualmente atractivos.</p>
+        <p>He participado en proyectos académicos y personales enfocados en el diseño y desarrollo de sitios web responsivos. 
+          Tengo conocimientos en HTML, CSS, JavaScript y frameworks como Bootstrap y Tailwind CSS. 
+          Además, me interesa seguir aprendiendo sobre bases de datos, desarrollo backend y herramientas modernas como React o Node.js.</p>
+        <p>Mi objetivo a corto plazo es fortalecer mis habilidades técnicas y desarrollar un portafolio profesional sólido que refleje mi crecimiento como desarrollador. 
+          A mediano plazo, aspiro a integrarme en un equipo de trabajo donde pueda contribuir con mis conocimientos y seguir aprendiendo de profesionales del área tecnológica.</p>
+      </div>
+      <aside class="p-5 rounded-2xl border border-slate-200 bg-slate-50">
+        <h3 class="font-semibold mb-3">Datos rápidos</h3>
+        <ul class="space-y-2 text-sm">
+          <li>Ubicación: Quevedo/Ecuador</li>
+          <li>Experiencia: 2 Años</li>
+          <li>Idiomas: [ES/EN]</li>
+          <li>Intereses: [UX, IA, Web3, etc.]</li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+
+  <!-- PORTAFOLIO -->
+  <section id="portafolio" class="section">
+    <div class="section-header">
+      <h2>Portafolio</h2>
+      <p>Proyectos representativos.</p>
+    </div>
+    <div class="max-w-6xl mx-auto grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+      <!-- tarjeta 1 -->
+      <div class="card">
+        <img src="assets/img/img_proyecto1.png" class="card-img-top" alt="Proyecto 1">
+        <div class="card-body">
+         <h5 class="card-title">Sofware Detector De Phishing</h5>
+         <p class="card-text">
+          Desarrollé un Detector de Phishing en Java con el objetivo de identificar mensajes sospechosos que podrían ser intentos de fraude digital.
+          El programa analiza el contenido de un archivo de texto línea por línea, buscando frases típicas utilizadas en correos falsos, como “Su cuenta ha sido comprometida” o “Restablecer contraseña ahora”.
+          Cada frase tiene un valor de riesgo asignado, y el sistema calcula un puntaje total que representa la probabilidad de que el mensaje sea fraudulento.
+          Este proyecto me permitió aplicar mis conocimientos en manejo de archivos, estructuras de control y lógica de programación, además de fortalecer mi comprensión sobre seguridad informática.
+         </p>
+         <a href="https://github.com/bryanv834/programaDetectorDePhishing/blob/master/src/programaDetectorDePhishing.java" class="btn btn-outline-primary btn-sm" target="_blank">Ver código</a>
+         <a href="https://github.com/bryanv834/programaDetectorDePhishing.git" class="btn btn-primary btn-sm" target="_blank">Ver sitio</a>
+       </div>
+     </div>
+
+      <!-- tarjeta 2 -->
+      <div class="card">
+        <img src="assets/img/img_proyecto2.png" class="card-img-top" alt="Proyecto 1">
+        <div class="card-body">
+         <h5 class="card-title">Tienda Virtual "TechStore"</h5>
+         <p class="card-text">
+          Desarrollé un prototipo de tienda en línea que incluye un catálogo de productos, 
+          un carrito de compras funcional y un sistema de búsqueda dinámico.
+          El proyecto fue implementado con JavaScript y utiliza almacenamiento local (LocalStorage) 
+          para gestionar los datos de los productos y las compras de los usuarios.
+         </p>
+         <a href="https://github.com/bryanv834/TechStoree433wt.git" class="btn btn-outline-primary btn-sm" target="_blank">Ver código</a>
+         <a href="https://github.com/bryanv834/TechStoree433wt.git" class="btn btn-primary btn-sm" target="_blank">Ver sitio</a>
+       </div>
+     </div>
+      <!-- tarjeta 3 -->
+          <div class="card">
+        <img src="assets/img/img_proyrcto3.jpg" class="card-img-top" alt="Proyecto 1">
+        <div class="card-body">
+         <h5 class="card-title">App de Notas</h5>
+         <p class="card-text">
+          Desarrollé una aplicación web para gestionar notas personales, que permite crear, 
+          editar y eliminar notas de forma sencilla. Utilicé HTML, CSS y JavaScript 
+          para construir la interfaz y la lógica del sistema. 
+          Además, implementé almacenamiento local (LocalStorage) para guardar las notas directamente en el navegador,
+          asegurando que el usuario pueda acceder a su información incluso sin conexión a internet.
+         </p>
+         <a href="https://github.com/bryanv834/AppNotas/edit/main/index.html#L11C11" class="btn btn-outline-primary btn-sm" target="_blank">Ver código</a>
+         <a href="https://github.com/bryanv834/AppNotas.git" class="btn btn-primary btn-sm" target="_blank">Ver sitio</a>
+       </div>
+     </div>
+    </div>
+  </section>
+
+  <!-- HABILIDADES -->
+  <section id="habilidades" class="text-center my-5">
+    <div class="section-header">
+      <h2>Habilidades</h2>
+      <p>Tecnologías, herramientas y metodologías.</p>
+    </div>
+    <div class="d-flex flex-wrap justify-content-center gap-2 mt-3">
+      <span class="chip">HTML5</span>
+      <span class="chip">CSS3</span>
+      <span class="chip">JavaScript</span>
+      <span class="chip">Bootstrap</span>
+      <span class="chip">Tailwind</span>
+      <span class="chip">GitHub</span>
+      
+    </div>
+  </section>
+
+  <!-- CONTACTO -->
+  <section id="contacto" class="section">
+    <div class="section-header">
+      <h2>Contacto</h2>
+      <p>Completa el formulario y me pondré en contacto.</p>
+    </div>
+    <form id="contact-form" class="max-w-2xl mx-auto space-y-4">
+      <div>
+        <label class="label" for="name">Nombre</label>
+        <input class="input" id="name" name="name" type="text" placeholder="Tu nombre" required />
+      </div>
+      <div>
+        <label class="label" for="email">Correo</label>
+        <input class="input" id="email" name="email" type="email" placeholder="tucorreo@ejemplo.com" required />
+      </div>
+      <div>
+        <label class="label" for="message">Mensaje</label>
+        <textarea class="textarea" id="message" name="message" rows="5" placeholder="Escribe tu mensaje..." required></textarea>
+      </div>
+      <div class="flex items-center gap-3">
+        <button type="submit" class="btn-primary">Enviar</button>
+        <span id="form-status" class="text-sm text-slate-500"></span>
+      </div>
+      <p class="text-xs text-slate-500">
+        *Este formulario usa EmailJS.
+      </p>
+    </form>
+  </section>
+
+  <!-- Pie de pagina -->
+  <footer class="py-10 border-t border-slate-200 mt-10">
+    <div class="max-w-6xl mx-auto px-4 flex flex-col md:flex-row items-center justify-between gap-4">
+      <p class="text-sm">© <span id="year"></span> Bryan Valencia. Todos los derechos reservados.</p>
+       <!-- Redes sociales -->
+<div class="social-links mt-4">
+  <a href="https://github.com/bryanv834" target="_blank" aria-label="GitHub" class="text-dark me-3 fs-4">
+    <i class="fa-brands fa-github"></i>
+  </a>
+  <a href="https://www.linkedin.com/in/bryan-david-valencia-alarcon-a0128a395/" target="_blank" aria-label="LinkedIn" class="text-primary me-3 fs-4">
+    <i class="fa-brands fa-linkedin"></i>
+  </a>
+  <a href="https://x.com/brya80897" target="_blank" aria-label="Twitter/X" class="text-dark fs-4">
+    <i class="fa-brands fa-x-twitter"></i>
+  </a>
+</div>
+
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
